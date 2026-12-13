@@ -178,7 +178,11 @@ dialog::backdrop{background:rgba(15,20,40,.72)}
 .dlg p{margin:0 0 10px}
 .dlg .src{font-size:.86rem;color:#5a4636}
 .dlg button{margin-top:8px;font:700 .95rem var(--body);background:var(--ink);color:var(--paper);border:0;border-radius:999px;padding:9px 20px;cursor:pointer}
-.foot{margin-top:30px;border-top:1px solid rgba(255,242,216,.25);padding-top:18px;font-size:.88rem;max-width:72ch;color:#e6d8bd}
+.foot{margin-top:30px;border-top:1px solid rgba(255,242,216,.25);padding-top:18px;font-size:.88rem;color:#e6d8bd;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:flex-start;justify-content:space-between}
+.foot-text{flex:1 1 320px;max-width:72ch}
+.foot-by{flex:0 0 auto;margin-left:auto;display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;font-weight:700;font-size:.8rem;letter-spacing:.04em}
+.foot-by img{width:84px;height:84px;display:block;transition:transform .15s}
+.foot-by:hover img{transform:translateY(-3px)}
 .foot p{margin:0 0 8px}
 </style>
 <dialog id="dlg" aria-labelledby="dlg-title">
@@ -191,9 +195,12 @@ dialog::backdrop{background:rgba(15,20,40,.72)}
 </dialog>
 
 <footer class="foot">
+  <div class="foot-text">
   <p><b>What this is.</b> A mock calendar, made for a laugh in a rough fortnight. The entries are real and come from public reporting as of Sunday 13 December 2026, 10pm AEDT. Dates are when each event happened or was disclosed, as reported. Where a door says claimed, the figure comes from the attackers and is not confirmed.</p>
   <p><b>What it is not.</b> Official, complete, or connected to any organisation named. The record tally adds published counts from Woolworths, Australia Post (customers and staff), Bunnings, Boost Juice and Crown, so the same person can be counted more than once.</p>
   <p>Sources: <a href="https://ci-isac.org.au/resources-posts/ci-isac-raises-cyber-threat-level-to-elevated">CI-ISAC</a> · <a href="https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198">ABC News</a> · <a href="https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t">SBS News</a> · <a href="https://minister.homeaffairs.gov.au/TonyBurke/Pages/press-conference-sydney-09122026.aspx">Home Affairs</a> · <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a> · <a href="https://whtc.com/2026/12/11/australias-david-jones-reports-cyber-incident-affecting-customer-information/">Reuters</a></p>
+  </div>
+  <a class="foot-by" href="https://badran.com.au/" aria-label="Badran Tech website"><img src="badran-logo.png" alt="Badran Tech logo" width="84" height="84"><span>badran.com.au</span></a>
 </footer>
 </main>
 
