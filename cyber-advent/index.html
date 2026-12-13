@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aussie cyber advent calendar</title>
+<meta name="description" content="A mock advent calendar of the December 2026 wave of Australian cyber incidents. Doors 1 to 13 are open and show what was disclosed each day; doors 14 to 24 are sealed and hold a security tip. Outback dusk look with a kangaroo, koala, emu, wombat and echidna. Unofficial satire built on public news reporting, also findable as a breach timeline or breach tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: one committed world, outback at dusk. Indigo sky falls to sunset orange, red earth floor.
+   Sealed doors are eucalyptus green with wattle numerals; open doors are paper cards with a hinged sliver. */
+:root{--sky:#1b2748;--sunset:#e2703a;--earth:#9c3a1c;--gum:#4f7361;--gum-dark:#35503f;--wattle:#f6c531;--paper:#fff2d8;--ink:#24160e;
+  --display:"Bowlby One","Arial Black",Impact,sans-serif;--body:"Karla","Helvetica Neue",Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--sky);color:var(--paper);font:400 16px/1.5 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--wattle);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="roo" viewBox="0 0 100 100">
+    <path d="M30 74 Q10 82 3 95 L9 96 Q20 86 38 83Z"/>
+    <circle cx="38" cy="68" r="16"/>
+    <ellipse cx="50" cy="50" rx="14" ry="25" transform="rotate(28 50 50)"/>
+    <path d="M36 78 L50 91 L68 91 L68 96 L44 96 L28 82Z"/>
+    <ellipse cx="63" cy="32" rx="7" ry="12" transform="rotate(22 63 32)"/>
+    <ellipse cx="71" cy="21" rx="10" ry="6" transform="rotate(-12 71 21)"/>
+    <ellipse cx="63" cy="10" rx="3" ry="8" transform="rotate(-14 63 10)"/>
+    <ellipse cx="69" cy="9" rx="3" ry="8" transform="rotate(8 69 9)"/>
+    <path d="M61 42 L72 51" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="koala" viewBox="0 0 100 100">
+    <circle cx="22" cy="34" r="18"/><circle cx="78" cy="34" r="18"/>
+    <ellipse cx="50" cy="56" rx="33" ry="31"/>
+    <ellipse cx="50" cy="62" rx="9" ry="13" fill="var(--sunset)"/>
+    <circle cx="35" cy="50" r="3.5" fill="var(--sunset)"/><circle cx="65" cy="50" r="3.5" fill="var(--sunset)"/>
+  </symbol>
+  <symbol id="emu" viewBox="0 0 100 100">
+    <path d="M12 58 Q8 44 22 46 Z"/>
+    <ellipse cx="42" cy="56" rx="27" ry="18"/>
+    <path d="M60 50 Q70 40 68 18" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="70" cy="15" r="6.5"/>
+    <path d="M75 12 L90 17 L75 19Z"/>
+    <path d="M36 70 L34 94 M50 70 L53 94 M27 95 H40 M46 95 H60" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="wombat" viewBox="0 0 100 100">
+    <rect x="10" y="42" width="78" height="40" rx="20"/>
+    <circle cx="70" cy="43" r="6"/><circle cx="81" cy="48" r="5"/>
+    <rect x="20" y="76" width="13" height="14" rx="5"/><rect x="60" y="76" width="13" height="14" rx="5"/>
+    <ellipse cx="86" cy="64" rx="4" ry="5" fill="var(--sunset)"/><circle cx="76" cy="57" r="2.5" fill="var(--sunset)"/>
+  </symbol>
+  <symbol id="echidna" viewBox="0 0 100 100">
+    <path d="M8 84 Q14 40 48 38 Q78 40 82 84Z"/>
+    <path d="M80 74 L98 80 L80 84Z"/>
+    <path d="M18 52 L8 36 M28 44 L22 24 M40 40 L38 18 M52 39 L56 18 M63 43 L72 24 M72 52 L84 38" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+    <rect x="22" y="80" width="12" height="10" rx="4"/><rect x="58" y="80" width="12" height="10" rx="4"/>
+  </symbol>
+</svg>
+
+<style>
+.hero{position:relative;background:linear-gradient(180deg,var(--sky) 0%,#3a2f5c 48%,#a8503f 82%,var(--sunset) 100%);padding:28px 20px 0;overflow:hidden}
+.hero-in{max-width:1080px;margin:0 auto;position:relative}
+.cross{position:absolute;right:4%;top:6px;width:120px;height:130px;opacity:.9}
+.eyebrow{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--wattle);margin:0 0 10px}
+h1{font:400 clamp(2.1rem,6.4vw,4.4rem)/1 var(--display);margin:0;max-width:11ch;text-wrap:balance;text-shadow:0 4px 0 rgba(0,0,0,.28)}
+h1 em{font-style:normal;color:var(--wattle)}
+.lede{max-width:56ch;margin:16px 0 0;font-size:1.06rem}
+.tally{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+.tally li{background:rgba(27,39,72,.62);border:1px solid rgba(255,242,216,.28);border-radius:999px;padding:6px 14px;font-weight:500;font-size:.92rem;font-variant-numeric:tabular-nums}
+.tally b{color:var(--wattle)}
+.mob{display:flex;align-items:flex-end;gap:clamp(8px,3vw,34px);margin-top:26px;color:var(--ink);height:clamp(70px,13vw,128px)}
+.mob svg{height:100%;width:auto;flex:0 1 auto;fill:currentColor}
+.mob svg:nth-child(2){height:62%}.mob svg:nth-child(4){height:50%}.mob svg:nth-child(5){height:46%}
+.mob .gap{flex:1}
+.ground{height:16px;background:var(--earth);margin:0 -20px}
+</style>
+<header class="hero">
+  <div class="hero-in">
+    <svg class="cross" viewBox="0 0 120 130" aria-hidden="true" fill="#fff2d8">
+      <circle cx="60" cy="12" r="3.2"/><circle cx="96" cy="52" r="3"/><circle cx="60" cy="112" r="3.6"/><circle cx="22" cy="62" r="3"/><circle cx="74" cy="74" r="1.8"/>
+    </svg>
+    <p class="eyebrow">December 2026 · Unofficial · Not affiliated with anyone named</p>
+    <h1>Aussie cyber <em>advent</em> calendar</h1>
+    <p class="lede">One door a day, and this year most of them have a notification email behind them. Doors 1 to 13 are open, and every one of them had something behind it. The rest are sealed, and everyone would like them to stay boring.</p>
+    <ul class="tally">
+      <li><b>13</b> doors open</li>
+      <li><b>37</b> organisations named</li>
+      <li>about <b>19.4 million</b> records in the five incidents with published counts</li>
+      <li>threat level <b>ELEVATED</b></li>
+    </ul>
+    <div class="mob" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><use href="#roo"/></svg>
+      <svg viewBox="0 0 100 100"><use href="#koala"/></svg>
+      <svg viewBox="0 0 100 100"><use href="#emu"/></svg>
+      <span class="gap"></span>
+      <svg viewBox="0 0 100 100"><use href="#wombat"/></svg>
+      <svg viewBox="0 0 100 100"><use href="#echidna"/></svg>
+    </div>
+  </div>
+  <div class="ground"></div>
+</header>
+
+<style>
+main{max-width:1080px;margin:0 auto;padding:26px 20px 40px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;list-style:none;margin:0;padding:0}
+@media (max-width:980px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+.door{position:relative;display:flex;flex-direction:column;width:100%;height:100%;min-height:178px;text-align:left;font:inherit;border:0;border-radius:6px;cursor:pointer;padding:12px 12px 12px 22px;transition:transform .15s}
+.door:hover{transform:translateY(-3px)}
+.door .n{font:400 1.7rem/1 var(--display);font-variant-numeric:tabular-nums}
+.door.open{background:var(--paper);color:var(--ink);box-shadow:0 3px 0 rgba(0,0,0,.35)}
+.door.open::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;border-radius:6px 0 0 6px;background:repeating-linear-gradient(180deg,var(--gum) 0 14px,var(--gum-dark) 14px 16px)}
+.door.open .n{color:var(--earth)}
+.door h2{font:700 1rem/1.2 var(--body);margin:8px 0 4px;text-wrap:balance}
+.door p{margin:0;font-size:.86rem;line-height:1.35}
+.door .tag{margin-top:auto;padding-top:8px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--earth)}
+.door.quiet{background:#e9dcc0}
+.door.quiet .tag{color:var(--gum-dark)}
+.door.sealed{background:repeating-linear-gradient(90deg,var(--gum) 0 22px,var(--gum-dark) 22px 24px);color:var(--wattle);align-items:center;justify-content:center;padding:12px;box-shadow:inset 0 0 0 3px var(--gum-dark),0 3px 0 rgba(0,0,0,.35)}
+.door.sealed .n{font-size:2.6rem;text-shadow:0 3px 0 rgba(0,0,0,.3)}
+.door.sealed svg{width:58px;height:58px;fill:var(--ink);opacity:.5;margin-top:6px}
+.door.sealed::after{content:"";position:absolute;right:12px;top:50%;width:10px;height:10px;border-radius:50%;background:var(--wattle);box-shadow:0 2px 0 rgba(0,0,0,.4)}
+.more{display:none}
+</style>
+<main>
+<ol class="grid">
+  <li><button class="door open" data-d="1"><span class="n">1</span><h2>4WD Supacentre / Adventure Kings</h2><p>The checkout is already leaking. At Monash IVF, an intrusion is under way.</p><span class="tag">Card skimming</span>
+    <div class="more"><p><b>4WD Supacentre / Adventure Kings</b>: the retailer later said a third party had altered its website, so names, addresses, phone numbers and payment card details typed at checkout between 30 November and 9 December may have been captured. No count disclosed.</p><p><b>Monash IVF</b>: the intrusion it would disclose on the 3rd ran across 1 and 2 December.</p><p class="src">Sources: <a href="https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t">SBS News</a>, <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="2"><span class="n">2</span><h2>Dan Murphy's</h2><p>Spots someone in its My Dan's loyalty data. Murdoch Uni is caught by a supplier.</p><span class="tag">Loyalty data</span>
+    <div class="more"><p><b>Dan Murphy's</b> (Endeavour Group) identifies unauthorised access to some My Dan's member data: names, emails, phone numbers and dates of birth. The company put it at under 0.5% of 5.5 million members.</p><p><b>Murdoch University</b>: student and staff data exposed through a breach at supplier Turnitin.</p><p class="src">Sources: <a href="https://www.indailysa.com.au/news/just-in/2026/12/04/dan-murphys-loyalty-members-targeted-in-data-breach">InDaily</a>, <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="3"><span class="n">3</span><h2>Monash IVF</h2><p>Patient data copied. Cabrini and Albury Wodonga Health too. And the $11.70 mystery begins.</p><span class="tag">Health</span>
+    <div class="more"><p><b>Monash IVF</b> tells the ASX that patient health and treatment data was copied, through social engineering and a website flaw. Bank or card details of 53 patients are confirmed affected.</p><p><b>Cabrini Health</b>: one admin staff account compromised. <b>Albury Wodonga Health</b>: internal systems accessed. An extortion group claims large sets of records from both; those figures are unconfirmed.</p><p><b>The $11.70 mystery</b>: a Victorian man sees 19 small charges labelled Australia Post on his card that evening. Australia Post later says such charges are unrelated to its breach, which held no card data.</p><p class="src">Sources: <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a>, <a href="https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526">ABC News</a></p></div></button></li>
+  <li><button class="door open" data-d="4"><span class="n">4</span><h2>Woolworths</h2><p>About 14 million records. Plus Australia Post, Regis, two theme park operators and DoorDash.</p><span class="tag">Six in a day</span>
+    <div class="more"><p><b>Woolworths</b>: names, dates of birth, addresses, emails, phones and Everyday Rewards card numbers in a database of about 14 million records.</p><p><b>Australia Post</b> detects its intruder. It goes public on the 8th.</p><p><b>Regis Healthcare</b>: limited staff, resident and visitor data.</p><p><b>Village Roadshow Theme Parks</b> and <b>SEA LIFE Melbourne</b>: each exposed through an outside ticketing or booking provider.</p><p><b>DoorDash</b>: says automated AI tools were used to reach names, emails, phones and delivery addresses in November.</p><p class="src">Sources: <a href="https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198">ABC News</a>, <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="5"><span class="n">5</span><h2>PetSure</h2><p>The pet insurance administrator behind several big brands. Names and contact details.</p><span class="tag">Pet insurance</span>
+    <div class="more"><p><b>PetSure</b> discloses that names, addresses, emails and phone numbers were accessed. It administers pet policies sold under other insurers' brands. No count disclosed.</p><p class="src">Sources: <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="6"><span class="n">6</span><h2>Estia Health</h2><p>A leak site claims about 15,000 files from the aged care provider.</p><span class="tag">Claimed</span>
+    <div class="more"><p>The extortion group Dataleaks claims roughly 15,000 files from <b>Estia Health</b>. The company says it is investigating. The claim is not confirmed.</p><p class="src">Sources: <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="7"><span class="n">7</span><h2>A leak site's busy Monday</h2><p>ForHealth, 4Cyte, Latrobe Community Health and Mind Australia are all claimed.</p><span class="tag">Mostly claims</span>
+    <div class="more"><p>Dataleaks posts claims against four health organisations: <b>ForHealth Group</b> (about 936,000 patient rows across ten centres), <b>4Cyte Pathology</b>, <b>Latrobe Community Health</b> and <b>Mind Australia</b>. These are the attackers' figures. 4Cyte says one device was involved and contained.</p><p><b>Scanlan Theodore</b>: customer names, contacts and spending records exposed through analytics supplier Triple Whale.</p><p><b>Outdoor Supacentre</b> notices unauthorised activity on its own site.</p><p class="src">Sources: <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="8"><span class="n">8</span><h2>Australia Post, and three more</h2><p>5 million customers, 335,000 staff. Woolworths goes offline and takes the bottle shops with it. Megaport.</p><span class="tag">Four in a day</span>
+    <div class="more"><p><b>Australia Post</b> discloses: about 5 million customers and 335,000 current and former staff. The attacker reportedly got in through two test environments. Staff data includes salary and superannuation fund.</p><p><b>Woolworths</b> reports a further incident and pulls its online store, Big W and Milkrun offline. Online shopping at <b>BWS and Dan Murphy's</b> goes with it, because they still share Woolworths systems.</p><p><b>Megaport</b> halts trading after five of 20 servers at its Latitude.sh platform are compromised.</p><p class="src">Sources: <a href="https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488">ABC News</a>, <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="9"><span class="n">9</span><h2>NAB</h2><p>A DDoS takes online banking down for hours. St Vincent's Melbourne and McPherson's are hit. The minister says "31 minutes".</p><span class="tag">Outage</span>
+    <div class="more"><p><b>NAB</b> says services were restored and no customer data was compromised. Two other big four banks reportedly fended off similar attacks.</p><p><b>St Vincent's Hospital Melbourne</b>: unauthorised access to internal systems; operations unaffected.</p><p><b>McPherson's</b>: IT systems accessed, order fulfilment stopped.</p><p><b>4WD Supacentre</b> tells customers and shuts its old online store.</p><p>The Home Affairs minister says the time from finding a vulnerability to exploiting it has fallen from 10 hours earlier this year to examples of around 31 minutes.</p><p class="src">Sources: <a href="https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090">ABC News</a>, <a href="https://minister.homeaffairs.gov.au/TonyBurke/Pages/press-conference-sydney-09122026.aspx">Home Affairs transcript</a>, <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="10"><span class="n">10</span><h2>Bunnings</h2><p>About 70,000 records. Also TFE Hotels, Crown, Boost Juice, Queensland Justice, Nestlé and The Ordinary.</p><span class="tag">Busiest door</span>
+    <div class="more"><p><b>Bunnings</b>: names, emails and some phone numbers for about 70,000 customers and suppliers. No sausage sizzle data was reported taken.</p><p><b>TFE Hotels</b> (outside reservation platform), <b>Crown Resorts</b> (about 10,000 customers) and <b>Boost Juice</b> (about 15,000 loyalty records): all through outside providers.</p><p><b>Queensland Department of Justice</b>: a staff account compromised by phishing.</p><p><b>Nestlé</b>: two groups claim 51 GB of employee, consumer and partner data.</p><p><b>The Ordinary</b>: tells customers its reviews supplier Bazaarvoice was breached on 24 November.</p><p><b>CI-ISAC</b> raises its threat level to Elevated. <b>APRA and ASIC</b> call banks, super funds and insurers to an urgent briefing.</p><p class="src">Sources: <a href="https://ci-isac.org.au/resources-posts/ci-isac-raises-cyber-threat-level-to-elevated">CI-ISAC</a>, <a href="https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198">ABC News</a>, <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="11"><span class="n">11</span><h2>David Jones</h2><p>Plus the Attorney-General's Department, Regional Australia Bank, two universities, and Xero switches itself off to patch.</p><span class="tag">Six in a day</span>
+    <div class="more"><p><b>David Jones</b>: names, emails, addresses, phones, dates of birth and purchase history. No count yet. Emailed rewards vouchers cannot be redeemed in store and customers must reset passwords.</p><p><b>Attorney-General's Department</b>: a register covering about 2,500 Family Dispute Resolution practitioners, through a vulnerability since fixed.</p><p><b>Regional Australia Bank</b>: contact, account and transaction history; still investigating.</p><p><b>University of Sydney</b> (a maths server, no evidence data was taken) and <b>James Cook University</b> (Singapore students).</p><p><b>Xero</b> takes Partner Hub offline for about five hours to patch a critical Microsoft vulnerability. It reports no evidence of any access.</p><p class="src">Sources: <a href="https://whtc.com/2026/12/11/australias-david-jones-reports-cyber-incident-affecting-customer-information/">Reuters</a>, <a href="https://status.xero.com/history">Xero status</a>, <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a></p></div></button></li>
+  <li><button class="door open" data-d="12"><span class="n">12</span><h2>Tasmanian Government</h2><p>An internal IT system hacked overnight. Woolworths online enters day five.</p><span class="tag">Today</span>
+    <div class="more"><p><b>Tasmanian Government</b>: says an internal IT system was hacked overnight on Friday and that no personal data was compromised. It has not named the department.</p><p><b>Woolworths</b>: Everyday Rewards dollars work in store again. The website, app and delivery are still down with no restart date.</p><p>As of 9pm AEDT, Saturday 12 December.</p><p class="src">Sources: <a href="https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074">ABC News</a>, <a href="https://tickernews.co/woolworths-begins-restoring-services-after-cyber-attack/">Ticker News</a></p></div></button></li>
+
+  <li><button class="door open" data-d="13"><span class="n">13</span><h2>SAEnguine</h2><p>A MediaTek Wi-Fi driver flaw lets anyone in range join without the password. No fix yet.</p><span class="tag">No patch</span>
+    <div class="more"><p>Not an Australian breach, but it lands on a lot of Australian shelves. Researcher Mohammed al-Ramadany published a set of flaws in <b>mt_wifi</b>, MediaTek's closed-source access point driver, on 12 December with no advance warning to vendors. Stock firmware on routers from GL.iNet, ASUS, Xiaomi, TP-Link and Cudy ships it.</p><p>Someone within radio range can join a WPA2 or WPA3 network without knowing the password, even with WPS switched off. The write-up also covers recovering WPA3 session keys from captured traffic in about ten seconds and rebooting a router without logging in. It was tested over the air on a GL.iNet Flint 2 running firmware 4.11.4.</p><p>As of 13 December no vendor had shipped a fix. The attacker has to be physically nearby; this is not exploitable over the internet. The open-source mt76 driver used by plain OpenWrt is a different codebase.</p><p class="src">Sources: <a href="https://subjective.work/blog/saenguine/en.html">Researcher's write-up</a>, <a href="https://shiftdelete.net/en/mediatek-wi-fi-driver-flaw-wpa3-password-bypass">ShiftDelete</a></p></div></button></li>
+  <li><button class="door sealed" data-d="14" data-tip="Turn on multi-factor authentication wherever it is offered."><span class="n">14</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#koala"/></svg></button></li>
+  <li><button class="door sealed" data-d="15" data-tip="Install updates the day they arrive. Exploits now turn up within the hour."><span class="n">15</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#emu"/></svg></button></li>
+  <li><button class="door sealed" data-d="16" data-tip="Read your card statement, especially if you shopped at 4WD Supacentre between 30 November and 9 December."><span class="n">16</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#wombat"/></svg></button></li>
+  <li><button class="door sealed" data-d="17" data-tip="Treat any Woolworths or Australia Post email as phishing until proven otherwise. Go to the site yourself."><span class="n">17</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#echidna"/></svg></button></li>
+  <li><button class="door sealed" data-d="18" data-tip="Reset your David Jones password, and any other account that shared it."><span class="n">18</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#roo"/></svg></button></li>
+  <li><button class="door sealed" data-d="19" data-tip="A site taken offline on purpose can be good practice. Do not take it out on the staff."><span class="n">19</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#koala"/></svg></button></li>
+  <li><button class="door sealed" data-d="20" data-tip="If you run a shop: lock down the checkout page so nobody else's script can load on it."><span class="n">20</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#emu"/></svg></button></li>
+  <li><button class="door sealed" data-d="21" data-tip="If you hold customer data: list every outside provider that has a copy."><span class="n">21</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#wombat"/></svg></button></li>
+  <li><button class="door sealed" data-d="22" data-tip="Delete records you no longer need. Former staff were caught in the Australia Post breach."><span class="n">22</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#echidna"/></svg></button></li>
+  <li><button class="door sealed" data-d="23" data-tip="Decide now how you would take a system offline, before you need to at 3am."><span class="n">23</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#roo"/></svg></button></li>
+  <li><button class="door sealed" data-d="24" data-tip="All anyone wants for Christmas is an empty door."><span class="n">24</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#koala"/></svg></button></li>
+</ol>
+
+<style>
+dialog{border:0;border-radius:8px;padding:0;max-width:min(560px,calc(100vw - 32px));width:100%;background:var(--paper);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(15,20,40,.72)}
+.dlg{padding:22px 24px 24px;border-left:10px solid var(--gum)}
+.dlg .when{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.76rem;color:var(--earth);margin:0}
+.dlg h3{font:400 1.7rem/1.1 var(--display);margin:6px 0 12px;text-wrap:balance}
+.dlg p{margin:0 0 10px}
+.dlg .src{font-size:.86rem;color:#5a4636}
+.dlg button{margin-top:8px;font:700 .95rem var(--body);background:var(--ink);color:var(--paper);border:0;border-radius:999px;padding:9px 20px;cursor:pointer}
+.foot{margin-top:30px;border-top:1px solid rgba(255,242,216,.25);padding-top:18px;font-size:.88rem;max-width:72ch;color:#e6d8bd}
+.foot p{margin:0 0 8px}
+</style>
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <p class="when" id="dlg-when"></p>
+    <h3 id="dlg-title"></h3>
+    <div id="dlg-body"></div>
+    <button type="button" id="dlg-close">Close the door</button>
+  </div>
+</dialog>
+
+<footer class="foot">
+  <p><b>What this is.</b> A mock calendar, made for a laugh in a rough fortnight. The entries are real and come from public reporting as of Sunday 13 December 2026, 10pm AEDT. Dates are when each event happened or was disclosed, as reported. Where a door says claimed, the figure comes from the attackers and is not confirmed.</p>
+  <p><b>What it is not.</b> Official, complete, or connected to any organisation named. The record tally adds published counts from Woolworths, Australia Post (customers and staff), Bunnings, Boost Juice and Crown, so the same person can be counted more than once.</p>
+  <p>Sources: <a href="https://ci-isac.org.au/resources-posts/ci-isac-raises-cyber-threat-level-to-elevated">CI-ISAC</a> · <a href="https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198">ABC News</a> · <a href="https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t">SBS News</a> · <a href="https://minister.homeaffairs.gov.au/TonyBurke/Pages/press-conference-sydney-09122026.aspx">Home Affairs</a> · <a href="https://ironsights.com.au/australian-data-breach-tracker">Iron Sights tracker</a> · <a href="https://whtc.com/2026/12/11/australias-david-jones-reports-cyber-incident-affecting-customer-information/">Reuters</a></p>
+</footer>
+</main>
+
+<script>
+(function(){
+  var dlg=document.getElementById('dlg'),when=document.getElementById('dlg-when'),
+      title=document.getElementById('dlg-title'),body=document.getElementById('dlg-body');
+  document.querySelectorAll('.door').forEach(function(d){
+    d.addEventListener('click',function(){
+      var day=d.dataset.d;
+      when.textContent=day+' December 2026';
+      if(d.classList.contains('sealed')){
+        title.textContent='Still sealed';
+        body.innerHTML='<p>This door opens on '+day+' December. With luck there is nothing behind it.</p><p><b>While you wait:</b> '+d.dataset.tip+'</p>';
+      }else{
+        title.textContent=d.querySelector('h2').textContent;
+        body.innerHTML=d.querySelector('.more').innerHTML;
+      }
+      if(dlg.showModal){dlg.showModal();}else{dlg.setAttribute('open','');}
+    });
+  });
+  document.getElementById('dlg-close').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open');});
+  dlg.addEventListener('click',function(e){if(e.target===dlg&&dlg.close)dlg.close();});
+})();
+</script>
+</body>
+</html>
