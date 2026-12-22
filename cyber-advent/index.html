@@ -191,6 +191,12 @@ dialog::backdrop{background:rgba(15,20,40,.72)}
 .dlg p{margin:0 0 10px}
 .dlg .src{font-size:.86rem;color:#5a4636}
 .dlg button{margin-top:8px;font:700 .95rem var(--body);background:var(--ink);color:var(--paper);border:0;border-radius:999px;padding:9px 20px;cursor:pointer}
+.srcs{margin-top:34px;border-top:1px solid rgba(255,242,216,.25);padding-top:18px;color:#e6d8bd}
+.srcs h2{font:400 1.25rem/1.1 var(--display);margin:0 0 6px;color:var(--paper)}
+.srcs-note{margin:0 0 14px;font-size:.88rem;max-width:72ch}
+.srcs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px 28px}
+.srcs h3{font:700 .74rem/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--wattle);margin:0 0 6px}
+.srcs ul{list-style:none;margin:0;padding:0;font-size:.86rem;display:flex;flex-direction:column;gap:4px}
 .foot{margin-top:30px;border-top:1px solid rgba(255,242,216,.25);padding-top:18px;font-size:.88rem;color:#e6d8bd;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:flex-start;justify-content:space-between}
 .foot-text{flex:1 1 320px;max-width:72ch}
 .foot-by{flex:0 0 auto;margin-left:auto;display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;font-weight:700;font-size:.8rem;letter-spacing:.04em}
@@ -206,6 +212,18 @@ dialog::backdrop{background:rgba(15,20,40,.72)}
     <button type="button" id="dlg-close">Close the door</button>
   </div>
 </dialog>
+
+<section class="srcs" aria-labelledby="srcs-h">
+  <h2 id="srcs-h">Where the daily check looks</h2>
+  <p class="srcs-note">Each door is built from a daily sweep of these sources, then checked against the original reporting linked inside the door.</p>
+  <div class="srcs-grid">
+    <div><h3>Australian breaches</h3><ul><li><a href="https://ironsights.com.au/australian-data-breach-tracker">IronSights breach tracker</a></li><li><a href="https://cyberincidents.au/">cyberincidents.au register</a></li><li><a href="https://www.webberinsurance.com.au/data-breaches-list">Webber Insurance breach list</a></li><li><a href="https://www.smartcompany.com.au/information-technology/">SmartCompany IT</a></li><li><a href="https://ransomnews.com/news/">RansomNews</a></li><li><a href="https://www.cyberdaily.au/news">Cyber Daily</a></li><li><a href="https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109">The Nightly company list</a></li><li><a href="https://haveibeenpwned.com/PwnedWebsites">Have I Been Pwned</a></li></ul></div>
+    <div><h3>Government and industry</h3><ul><li><a href="https://www.cyber.gov.au/alerts-and-advisories">ASD alerts and advisories</a></li><li><a href="https://ci-isac.org.au/resources">CI-ISAC resources</a></li></ul></div>
+    <div><h3>Exploited flaws</h3><ul><li>CISA Known Exploited Vulnerabilities</li><li><a href="https://thehackernews.com/search/label/Vulnerability">The Hacker News: Vulnerability</a></li></ul></div>
+    <div><h3>Channel and MSP news</h3><ul><li><a href="https://www.arnnet.com.au/">ARN</a></li><li><a href="https://www.itnews.com.au/">iTnews</a></li><li>Daily search for MSP, CSP and distributor breaches</li></ul></div>
+    <div><h3>Forums</h3><ul><li><a href="https://news.ycombinator.com/news">Hacker News</a></li><li><a href="https://www.ozbargain.com.au/forum/50999">OzBargain internet forum</a></li><li><a href="https://forums.whirlpool.net.au/forum/?action=newthreads">Whirlpool new threads</a></li></ul></div>
+  </div>
+</section>
 
 <footer class="foot">
   <div class="foot-text">
